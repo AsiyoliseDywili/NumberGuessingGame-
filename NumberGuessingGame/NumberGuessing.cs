@@ -6,9 +6,9 @@ namespace NumberGuessingGame
 {
     internal class NumberGuessing
     {
-        private int numberToGuess = 0;
-        private int minimum;
-        private int maximum;
+        public int numberToGuess = 0;
+        public int minimum;
+        public  int maximum;
         
         public NumberGuessing(int minimum, int maximum)
         {
@@ -24,7 +24,7 @@ namespace NumberGuessingGame
             this.maximum = maximum;
         }
 
-        GuessResult MakeGuess(int guess)
+        public GuessResult MakeGuess(int guess)
         {
             if (guess > maximum || guess < minimum)
             {
